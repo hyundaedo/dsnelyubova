@@ -20,9 +20,9 @@ theme:
         icon: material/weather-sunny
         name: Перейти на темную тему
   features:
-    - navigation.sections
     - content.code.copy
     - content.tooltips
+    - navigation.indexes
 
 extra:
   social:
@@ -52,7 +52,15 @@ markdown_extensions:
 nav:                                      #расположение всех ваших файлов
   # - Пояснения к тестовому заданию: index.md 
   # - Создание агента: just_ai.md
-  - Тестовое AIMOR: aimor_test.md
-  - Тестовое AIMOR (EN): aimor_test_eng.md
-  - Пояснения к тестовому заданию AIMOR: aimor_comm.md
+  - Главная: index.md
+  - Примеры моих работ:
+    - guide/index.md
+    - Тестовое AIMOR: 
+      - guide/AIMOR/index.md
+      - Тестовое AIMOR (EN): guide/AIMOR/aimor_test_eng.md
+      - Пояснения к тестовому заданию AIMOR: guide/AIMOR/aimor_comm.md
+    - Тестовое JustAI:
+      - guide/JustAI/index.md
+      - Пояснение к тестовому JustAI: guide/JustAI/comment.md
+  - Тестовое 24hS: test_24hs.md
 
