@@ -57,10 +57,12 @@ nav:                                      #расположение всех в�
     - guide/index.md
     - Тестовое AIMOR: 
       - guide/AIMOR/index.md
+      - Тестовое AIMOR (RU): guide/AIMOR/aimor_test_ru.md
       - Тестовое AIMOR (EN): guide/AIMOR/aimor_test_eng.md
       - Пояснения к тестовому заданию AIMOR: guide/AIMOR/aimor_comm.md
     - Тестовое JustAI:
       - guide/JustAI/index.md
+      - Тестовое Just AI: guide/JustAI/test_justai.md
       - Пояснение к тестовому JustAI: guide/JustAI/comment.md
   - Тестовое 24hS: test_24hs.md
 
